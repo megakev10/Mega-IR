@@ -5,7 +5,7 @@
 	(uuid "c44d2e2d-bfa6-4156-adab-b46f26ac879b")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:USB_C_Plug_USB2.0"
+		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
 			)
@@ -14,26 +14,24 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "P"
-				(at -10.16 19.05 0)
+			(property "Reference" "J"
+				(at 0 22.225 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "USB_C_Plug_USB2.0"
-				(at 12.7 19.05 0)
+			(property "Value" "USB_C_Receptacle_USB2.0_16P"
+				(at 0 19.685 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
 				)
 			)
 			(property "Footprint" ""
@@ -58,7 +56,7 @@
 					)
 				)
 			)
-			(property "Description" "USB 2.0-only Type-C Plug connector"
+			(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -80,7 +78,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "USB*C*Plug*"
+			(property "ki_fp_filters" "USB*C*Receptacle*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -91,7 +89,7 @@
 					)
 				)
 			)
-			(symbol "USB_C_Plug_USB2.0_0_0"
+			(symbol "USB_C_Receptacle_USB2.0_16P_0_0"
 				(rectangle
 					(start -0.254 -17.78)
 					(end 0.254 -16.764)
@@ -148,6 +146,17 @@
 					)
 				)
 				(rectangle
+					(start 10.16 0.254)
+					(end 9.144 -0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
 					(start 10.16 -2.286)
 					(end 9.144 -2.794)
 					(stroke
@@ -158,8 +167,41 @@
 						(type none)
 					)
 				)
+				(rectangle
+					(start 10.16 -4.826)
+					(end 9.144 -5.334)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -12.446)
+					(end 9.144 -12.954)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -14.986)
+					(end 9.144 -15.494)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 			)
-			(symbol "USB_C_Plug_USB2.0_0_1"
+			(symbol "USB_C_Receptacle_USB2.0_16P_0_1"
 				(rectangle
 					(start -10.16 17.78)
 					(end 10.16 -17.78)
@@ -360,7 +402,7 @@
 					)
 				)
 			)
-			(symbol "USB_C_Plug_USB2.0_1_1"
+			(symbol "USB_C_Receptacle_USB2.0_16P_1_1"
 				(pin passive line
 					(at 0 -22.86 90)
 					(length 5.08)
@@ -400,7 +442,7 @@
 				(pin bidirectional line
 					(at 15.24 10.16 180)
 					(length 5.08)
-					(name "CC"
+					(name "CC1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -444,6 +486,24 @@
 						)
 					)
 					(number "A7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -12.7 180)
+					(length 5.08)
+					(name "SBU1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -530,7 +590,7 @@
 				(pin bidirectional line
 					(at 15.24 7.62 180)
 					(length 5.08)
-					(name "VCONN"
+					(name "CC2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -538,6 +598,60 @@
 						)
 					)
 					(number "B5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -5.08 180)
+					(length 5.08)
+					(name "D+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 0 180)
+					(length 5.08)
+					(name "D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -15.24 180)
+					(length 5.08)
+					(name "SBU2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2003,55 +2117,13 @@
 		(at 135.89 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1358bf67-a2b2-44d3-8a0a-b390f0ec2b63")
+		(uuid "49e9f95d-6c36-475e-888c-e291a498ec45")
 	)
 	(junction
-		(at 180.34 97.79)
+		(at 140.97 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "461ff05f-98a6-4aaf-b837-a4d3b65895b7")
-	)
-	(junction
-		(at 184.15 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5d67df94-835a-45d9-b6d4-5b57f34ef0e0")
-	)
-	(junction
-		(at 199.39 97.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dbe9765d-c99d-450b-b239-1c6f58b14360")
-	)
-	(wire
-		(pts
-			(xy 171.45 127) (xy 171.45 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a984eaa-0023-4768-924d-34f530bfdda6")
-	)
-	(wire
-		(pts
-			(xy 171.45 76.2) (xy 163.83 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0dd90ef3-2d0f-4504-abe7-263349740ee3")
-	)
-	(wire
-		(pts
-			(xy 135.89 64.77) (xy 199.39 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "145f47d7-1d82-42e7-b5c3-8958dfc0ac68")
+		(uuid "7571e20a-a9b7-4678-8ebc-bd2ab1cf8feb")
 	)
 	(wire
 		(pts
@@ -2065,23 +2137,13 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 92.71) (xy 180.34 92.71)
+			(xy 135.89 64.77) (xy 140.97 64.77)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "35f77faf-7898-4918-9733-17ace7e19b68")
-	)
-	(wire
-		(pts
-			(xy 184.15 110.49) (xy 180.34 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37fa3f54-9364-4dc6-b5dd-ee38334f159c")
+		(uuid "25048758-c6e2-469b-944f-35fe61d8155d")
 	)
 	(wire
 		(pts
@@ -2105,26 +2167,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 92.71) (xy 180.34 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55247499-cb78-4565-a500-d0eb6aca3d18")
-	)
-	(wire
-		(pts
-			(xy 181.61 114.3) (xy 184.15 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "629f6fab-f15a-4b26-b06f-c4f7c607e02f")
-	)
-	(wire
-		(pts
 			(xy 184.15 83.82) (xy 189.23 83.82)
 		)
 		(stroke
@@ -2135,13 +2177,23 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 114.3) (xy 184.15 110.49)
+			(xy 231.14 128.27) (xy 231.14 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "70344939-92c7-44ee-a220-d3bb5995daf7")
+		(uuid "6facfe60-13bf-4d43-9997-8b1a78684031")
+	)
+	(wire
+		(pts
+			(xy 157.48 64.77) (xy 140.97 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bdaf633-786e-4806-a10b-318d7d9b5261")
 	)
 	(wire
 		(pts
@@ -2155,16 +2207,6 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 127) (xy 171.45 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8dff10be-57ec-4e80-9b9b-146fd9fd1ac3")
-	)
-	(wire
-		(pts
 			(xy 177.8 85.09) (xy 180.34 85.09)
 		)
 		(stroke
@@ -2172,16 +2214,6 @@
 			(type default)
 		)
 		(uuid "8f80ad2c-162b-4bde-9361-69e4334a3348")
-	)
-	(wire
-		(pts
-			(xy 184.15 115.57) (xy 184.15 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "904eb7c0-f37a-4b1a-a5da-3be3889b7432")
 	)
 	(wire
 		(pts
@@ -2195,23 +2227,33 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 76.2) (xy 163.83 77.47)
+			(xy 228.6 137.16) (xy 228.6 133.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a36f168c-b478-47c2-8016-bedeec2e3e23")
+		(uuid "ab9de496-4202-4004-9600-2f19f439c533")
 	)
 	(wire
 		(pts
-			(xy 167.64 80.01) (xy 163.83 80.01)
+			(xy 228.6 133.35) (xy 224.79 133.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b7ec97be-4de0-4bc5-842b-43096cfd17e3")
+		(uuid "ad5021e2-f418-4c91-b38f-379c97f669f8")
+	)
+	(wire
+		(pts
+			(xy 168.91 90.17) (xy 163.83 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b392dbc9-3675-4af5-b171-522481a16a1a")
 	)
 	(wire
 		(pts
@@ -2235,23 +2277,13 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 132.08) (xy 167.64 80.01)
+			(xy 168.91 78.74) (xy 168.91 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d022b857-b61e-474a-8e3d-8aae289b5c08")
-	)
-	(wire
-		(pts
-			(xy 199.39 64.77) (xy 199.39 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d283d859-5c77-406c-a868-cc698de3857d")
+		(uuid "dc9ea146-d8f8-4990-a689-402a4bc2cdcf")
 	)
 	(wire
 		(pts
@@ -2265,23 +2297,33 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 132.08) (xy 167.64 132.08)
+			(xy 224.79 128.27) (xy 231.14 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e901bd55-bee9-4c6f-9a50-c6727a9d3a44")
+		(uuid "f3a2600e-2deb-44b2-954a-50b6c7be1b88")
 	)
-	(wire
-		(pts
-			(xy 180.34 97.79) (xy 180.34 110.49)
+	(label "5V"
+		(at 224.79 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
-		(stroke
-			(width 0)
-			(type default)
+		(uuid "04ea8ade-cab4-40c6-9948-b5f9b8528df6")
+	)
+	(label "3.3V"
+		(at 157.48 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
-		(uuid "f6372adc-616e-48e0-a49c-0818da7a89b4")
+		(uuid "12541a5a-c40c-47c7-921a-6127e17e0cb4")
 	)
 	(label "GND"
 		(at 135.89 57.15 0)
@@ -2313,6 +2355,66 @@
 		)
 		(uuid "29bfe3da-0562-4731-8faf-224fee545b18")
 	)
+	(label "3.3V"
+		(at 173.99 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2edd8b46-f309-4584-81b0-a74cce4e0285")
+	)
+	(label "GND"
+		(at 201.93 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2f1c111e-915f-40f6-b77e-d1d65963e588")
+	)
+	(label "GND"
+		(at 209.55 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "320210fb-f56c-46e0-9ee1-5cc16e9694c5")
+	)
+	(label "D+"
+		(at 163.83 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "348b5f44-4bd6-47ed-87bf-72717ef9de14")
+	)
+	(label "GND"
+		(at 246.38 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "36abf6bf-adba-45c8-8214-36b64df391eb")
+	)
+	(label "5V"
+		(at 177.8 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "36d4550a-061d-4372-96ca-7ed92a6a08d6")
+	)
 	(label ""
 		(at 135.89 57.15 0)
 		(effects
@@ -2333,6 +2435,46 @@
 		)
 		(uuid "47cec337-de70-4943-99b1-2263a3c221e0")
 	)
+	(label "D+"
+		(at 236.22 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4c9301d4-d09f-41c0-b94f-b60603efc8ff")
+	)
+	(label "5V"
+		(at 180.34 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "53b70be7-35d8-46d3-ae6a-435361093e34")
+	)
+	(label "GND"
+		(at 232.41 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "58336faf-358e-47f0-8595-5e55855e169b")
+	)
+	(label "3.3V"
+		(at 92.71 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d830b78-a234-4d40-9522-a5d501e74c76")
+	)
 	(label "GND"
 		(at 182.88 105.41 0)
 		(effects
@@ -2344,6 +2486,36 @@
 		(uuid "6651c6f5-9742-4917-8f5a-6366be12006c")
 	)
 	(label "GND"
+		(at 195.58 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6b7a15a0-812b-446a-b700-88b37009a496")
+	)
+	(label "GND"
+		(at 140.97 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "74323e56-0b1b-4ab8-b9a0-a7c527e01525")
+	)
+	(label "D-"
+		(at 163.83 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8e913747-b998-4918-9fed-7eed7c37b269")
+	)
+	(label "GND"
 		(at 191.77 105.41 0)
 		(effects
 			(font
@@ -2353,25 +2525,65 @@
 		)
 		(uuid "8f7953c4-84ba-4f74-a4ad-1bc710fbc895")
 	)
-	(label "Vcc"
-		(at 92.71 69.85 0)
+	(label "D-"
+		(at 238.76 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "be3cb6e9-4dc9-41d4-b34b-7ba47dc6f7fb")
+		(uuid "9e738d3c-77ae-4505-8002-581ea34a7893")
 	)
-	(label "Vcc"
-		(at 173.99 102.87 0)
+	(label "GND"
+		(at 237.49 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "db8a3d94-a444-47f7-96e8-b05ee3f514b1")
+		(uuid "c6cafaae-7ce7-4c8e-8423-5a919a74f492")
+	)
+	(label "5V"
+		(at 246.38 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ca3e583d-06c8-406c-a8ad-4fceafb4431c")
+	)
+	(label "3.3V"
+		(at 199.39 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "da2ca60e-a814-4b4f-8194-f959a04d6f7a")
+	)
+	(label "5V"
+		(at 237.49 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc575a99-1b00-4a29-86f8-52a8e21e6dbe")
+	)
+	(label "GND"
+		(at 232.41 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "effffa29-6b39-4412-b849-dc2e68a77606")
 	)
 	(symbol
 		(lib_id "Regulator_Linear:AMS1117-1.5")
@@ -2490,7 +2702,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 136.8552 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -2563,6 +2775,7 @@
 		)
 		(property "Value" "ESP32-C3-WROOM-02"
 			(at 138.0333 64.77 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2572,7 +2785,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_Espressif:ESP32-C3-WROOM-02"
+		(property "Footprint" "RF_Module:ESP32-C3-WROOM-02"
 			(at 135.89 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2672,6 +2885,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 140.97 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "18f89e12-1134-4ccf-bea6-2d8e3bf21956")
+		(property "Reference" "C4"
+			(at 144.78 59.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 144.78 62.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 141.9352 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 140.97 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5e21d042-72e7-4879-8944-53babeb142e4")
+		)
+		(pin "2"
+			(uuid "c6cf8394-b4ca-4be7-be29-b665f1d0930a")
+		)
+		(instances
+			(project "Mega-ir gateway"
+				(path "/c44d2e2d-bfa6-4156-adab-b46f26ac879b"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 177.8 88.9 180)
 		(unit 1)
@@ -2705,7 +3000,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 176.784 88.646 90)
 			(hide yes)
 			(show_name no)
@@ -2754,6 +3049,373 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_US")
+		(at 228.6 123.19 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "26a5d1ff-52c0-4054-875e-ad001c6c97cc")
+		(property "Reference" "R6"
+			(at 228.6 116.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R_US"
+			(at 228.6 119.38 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 228.854 122.174 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 228.6 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3e094c29-6249-4537-9e1c-6f471592bc98")
+		)
+		(pin "1"
+			(uuid "f14751a2-2098-415f-9245-3279ddad7499")
+		)
+		(instances
+			(project "Mega-ir gateway"
+				(path "/c44d2e2d-bfa6-4156-adab-b46f26ac879b"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 232.41 137.16 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2c8f9eca-baf5-4a45-8903-3501215573be")
+		(property "Reference" "R8"
+			(at 232.41 130.81 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R_US"
+			(at 232.41 133.35 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 232.664 136.144 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 232.41 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "49f81341-f0c6-49fe-abfa-29ed04112d85")
+		)
+		(pin "1"
+			(uuid "200493d0-7aed-45e0-8d05-c8c226b775ca")
+		)
+		(instances
+			(project "Mega-ir gateway"
+				(path "/c44d2e2d-bfa6-4156-adab-b46f26ac879b"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
+		(at 209.55 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "31b61df8-aaba-4007-89cb-ff4f7a2638dc")
+		(property "Reference" "J1"
+			(at 209.55 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_C_Receptacle_USB2.0_16P"
+			(at 209.55 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+			(at 213.36 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+			(at 213.36 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 209.55 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A4"
+			(uuid "80aac168-5846-49b7-9d82-6920e7b3af20")
+		)
+		(pin "B6"
+			(uuid "fbfdd1e2-fc9d-4fce-9cdb-e4fc2d7bf760")
+		)
+		(pin "A5"
+			(uuid "0f16ebaa-7f4e-41e0-9bb1-0a07d9feded4")
+		)
+		(pin "B4"
+			(uuid "5969cee8-c885-4e5b-b253-f84ca4339d48")
+		)
+		(pin "B5"
+			(uuid "f566822d-4bc3-4580-98ad-a1805ea413dc")
+		)
+		(pin "SH"
+			(uuid "0c62d7bf-8b80-48dc-aacb-ed74e1d5fccd")
+		)
+		(pin "A12"
+			(uuid "66ef9137-fa7b-4ae2-a94e-67b9d28c2d0d")
+		)
+		(pin "B9"
+			(uuid "1e0a3ff6-9e9b-476c-ac92-b7130177c70a")
+		)
+		(pin "B7"
+			(uuid "a3a9c948-4044-400b-9ba6-0c6fd56b609e")
+		)
+		(pin "B8"
+			(uuid "5c84c446-2c10-4e79-8733-028e0625dfa1")
+		)
+		(pin "B12"
+			(uuid "fdfee27d-83ac-4650-a89f-1cee922c0ecd")
+		)
+		(pin "A8"
+			(uuid "7992f3ec-dc04-4807-84cb-a52c03768621")
+		)
+		(pin "B1"
+			(uuid "9e521256-43a8-4b63-b265-7a4fe176e612")
+		)
+		(pin "A7"
+			(uuid "bc3e18b2-782b-4694-9207-0bef3223a768")
+		)
+		(pin "A1"
+			(uuid "13a2f685-cd00-44fd-9a81-59b965c74d87")
+		)
+		(pin "A6"
+			(uuid "ca1d1291-dfb8-4a89-beb9-0f44b8d01341")
+		)
+		(pin "A9"
+			(uuid "4889c442-64fd-410c-b4b6-57a71436e54b")
+		)
+		(instances
+			(project "Mega-ir gateway"
+				(path "/c44d2e2d-bfa6-4156-adab-b46f26ac879b"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 237.49 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "79a3214f-2cb8-432b-af21-c905e9bd6b5e")
+		(property "Reference" "C5"
+			(at 241.3 111.7599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 241.3 114.2999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 238.4552 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 237.49 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ccedf658-9061-4e17-87c6-82a6c6fbe55b")
+		)
+		(pin "1"
+			(uuid "48cbef05-b688-48b3-ae29-70fa5e038b06")
+		)
+		(instances
+			(project "Mega-ir gateway"
+				(path "/c44d2e2d-bfa6-4156-adab-b46f26ac879b"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 199.39 101.6 0)
 		(unit 1)
@@ -2763,7 +3425,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7dbaeec7-29a6-4055-bdd0-6d79200f5b79")
 		(property "Reference" "C3"
 			(at 203.2 100.3299 0)
@@ -2787,7 +3448,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 200.3552 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2830,6 +3491,86 @@
 			(project "Mega-ir gateway"
 				(path "/c44d2e2d-bfa6-4156-adab-b46f26ac879b"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 228.6 120.65 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7fe8d41d-9fb1-4de4-95ed-e97bfa832e4b")
+		(property "Reference" "R5"
+			(at 228.6 114.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R_US"
+			(at 228.6 116.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 228.854 119.634 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 228.6 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7d1f05bc-b99a-4c15-a1bd-d70f98528947")
+		)
+		(pin "1"
+			(uuid "54919aa1-9184-414d-9c5f-602b514348f4")
+		)
+		(instances
+			(project "Mega-ir gateway"
+				(path "/c44d2e2d-bfa6-4156-adab-b46f26ac879b"
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -2916,6 +3657,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_US")
+		(at 234.95 130.81 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ae7fe8fb-edea-41e5-a592-53882c9370cf")
+		(property "Reference" "R7"
+			(at 234.95 124.46 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R_US"
+			(at 234.95 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 234.696 131.826 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 234.95 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "66190cf1-35cd-45d9-8d83-9f3c97785a59")
+		)
+		(pin "1"
+			(uuid "f1c28a1d-c1fa-4103-ac20-7eab7036bb4b")
+		)
+		(instances
+			(project "Mega-ir gateway"
+				(path "/c44d2e2d-bfa6-4156-adab-b46f26ac879b"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 182.88 101.6 0)
 		(unit 1)
@@ -2949,7 +3770,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 183.8452 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -2998,8 +3819,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:USB_C_Plug_USB2.0")
-		(at 166.37 129.54 0)
+		(lib_id "Device:C")
+		(at 246.38 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3008,29 +3829,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c91b4c97-d6ba-42aa-8381-185e94c962d8")
-		(property "Reference" "P1"
-			(at 166.37 106.68 0)
+		(uuid "c1b369ac-eb48-432d-bed4-1a8042c5e793")
+		(property "Reference" "C6"
+			(at 250.19 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "USB_C_Plug_USB2.0"
-			(at 166.37 109.22 0)
+		(property "Value" "C"
+			(at 250.19 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 170.18 129.54 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 247.3452 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3040,8 +3863,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 170.18 129.54 0)
+		(property "Datasheet" ""
+			(at 246.38 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3051,8 +3874,8 @@
 				)
 			)
 		)
-		(property "Description" "USB 2.0-only Type-C Plug connector"
-			(at 166.37 129.54 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 246.38 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3062,49 +3885,16 @@
 				)
 			)
 		)
-		(pin "A6"
-			(uuid "4905f06c-b0a0-437f-8b85-a707b8ebc8d8")
+		(pin "2"
+			(uuid "1ba258bb-4a41-4617-a740-bdfe9fe9a98b")
 		)
-		(pin "A7"
-			(uuid "b93a45cc-3f11-4125-a8e7-11630a252e57")
-		)
-		(pin "SH"
-			(uuid "f036d3b2-e8f9-4300-b366-8022535d5a1a")
-		)
-		(pin "A12"
-			(uuid "f247a055-21e5-4685-8637-511a6d4cc3b5")
-		)
-		(pin "A9"
-			(uuid "2d73d100-d8ec-4c3e-a43e-0d86b3265746")
-		)
-		(pin "B5"
-			(uuid "8aa99c1e-a80b-4ff7-b22f-23975f24a629")
-		)
-		(pin "A4"
-			(uuid "905bcec4-6aa3-434b-9937-2a50775aa2ca")
-		)
-		(pin "B4"
-			(uuid "aa33ea18-13e1-4d02-8d2f-fc1125817a21")
-		)
-		(pin "B1"
-			(uuid "0753d670-56bb-4487-8f13-3417d2e0fb1e")
-		)
-		(pin "A5"
-			(uuid "8bc5a97f-46e0-4fea-bbe2-b6fde3039e6a")
-		)
-		(pin "B12"
-			(uuid "c7e57c88-9c8d-4cd0-8d88-002c4c80e25d")
-		)
-		(pin "A1"
-			(uuid "f4237837-f9ed-47af-b495-418fda44830b")
-		)
-		(pin "B9"
-			(uuid "9f15a4d0-15f2-455d-8076-3538979693d5")
+		(pin "1"
+			(uuid "4e02162b-4ea4-4c8a-af92-248d9c524052")
 		)
 		(instances
 			(project "Mega-ir gateway"
 				(path "/c44d2e2d-bfa6-4156-adab-b46f26ac879b"
-					(reference "P1")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -3142,7 +3932,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 169.926 103.886 90)
 			(hide yes)
 			(show_name no)
@@ -3302,7 +4092,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 172.974 77.724 90)
 			(hide yes)
 			(show_name no)

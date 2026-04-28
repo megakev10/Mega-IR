@@ -1,0 +1,17 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"C1, C2";"C_0805_2012Metric_Pad1.18x1.45mm_HandSolder";2;"10uF";;;
+2;"C3";"C_0402_1005Metric_Pad0.74x0.62mm_HandSolder";1;"100nF";;;
+3;"C3";"C_0402_1005Metric_Pad0.74x0.62mm_HandSolder";1;"10uF";;;
+4;"C3";"C_0402_1005Metric_Pad0.74x0.62mm_HandSolder";1;"22uF";;;
+5;"C4";"C_0805_2012Metric_Pad1.18x1.45mm_HandSolder";1;"100nF";;;
+6;"D1";"LED_D3.0mm_IRBlack";1;"TSAL4400";;;
+7;"J1";"USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal";1;"USB_C_Receptacle_USB2.0_16P";;;
+8;"Q1";"TO-92_Inline";1;"BC337";;;
+9;"R2";"R_0805_2012Metric_Pad1.20x1.40mm_HandSolder";1;"10 K";;;
+10;"R3";"R_0805_2012Metric_Pad1.20x1.40mm_HandSolder";1;"40 ohm";;;
+11;"R4";"R_0805_2012Metric_Pad1.20x1.40mm_HandSolder";1;"1K";;;
+12;"R5, R6";"R_0805_2012Metric_Pad1.20x1.40mm_HandSolder";2;"5.1K";;;
+13;"R7";"R_0402_1005Metric_Pad0.72x0.64mm_HandSolder";1;"10K";;;
+14;"R8, R11";"R_0402_1005Metric_Pad0.72x0.64mm_HandSolder";2;"22 ohm";;;
+15;"U1";"ESP32-C3-WROOM-02";1;"ESP32-C3-WROOM-02";;;
+16;"U3";"SOT-223-3_TabPin2";1;"AMS1117-1.5";;;
